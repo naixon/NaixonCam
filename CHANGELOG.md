@@ -1,5 +1,17 @@
 # Changelog / Versions
 
+## 1.0.1
+
+**English**
+
+- **Important fix, 4th axis:** the angle of contours picked on the side of the bar was not saved with the project. After reopening it, the G-code used A0 instead of the right angle, with no warning. 3-axis projects are not affected.
+- Projects with a 4th axis saved with 1.0.0 do not contain this angle: select the side faces again before generating the G-code.
+
+**Français**
+
+- **Correction importante, 4e axe :** l'angle des contours pris sur le côté de la barre n'était pas enregistré avec le projet. Après réouverture, le G-code utilisait A0 au lieu du bon angle, sans avertissement. Les projets 3 axes ne sont pas concernés.
+- Les projets 4e axe enregistrés avec la 1.0.0 ne contiennent pas cet angle : resélectionnez les faces de côté avant de générer le G-code.
+
 ## 1.0.0
 
 **English** — First public release.

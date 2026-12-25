@@ -8,8 +8,8 @@ Deux fichiers sont proposés dans la [dernière version](https://github.com/naix
 
 | Fichier | Usage |
 |---|---|
-| **NaixonCam-Setup-1.0.0.exe** | Installateur. Vous choisissez le dossier ; pas besoin de droits administrateur pour une installation par utilisateur. |
-| **NaixonCam-1.0.0-portable.exe** | Version portable : se lance sans installation, par exemple depuis une clé USB. |
+| **NaixonCam-Setup-x.y.z.exe** | Installateur. Vous choisissez le dossier ; pas besoin de droits administrateur pour une installation par utilisateur. |
+| **NaixonCam-x.y.z-portable.exe** | Version portable : se lance sans installation, par exemple depuis une clé USB. |
 
 ### Windows affiche un avertissement
 

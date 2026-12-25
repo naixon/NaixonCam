@@ -8,8 +8,8 @@ Two files are offered in the [latest release](https://github.com/naixon/NaixonCa
 
 | File | Use |
 |---|---|
-| **NaixonCam-Setup-1.0.0.exe** | Installer. You choose the folder; no administrator rights needed for a per-user install. |
-| **NaixonCam-1.0.0-portable.exe** | Portable version: runs without installation, for example from a USB stick. |
+| **NaixonCam-Setup-x.y.z.exe** | Installer. You choose the folder; no administrator rights needed for a per-user install. |
+| **NaixonCam-x.y.z-portable.exe** | Portable version: runs without installation, for example from a USB stick. |
 
 ### Windows shows a warning
 
