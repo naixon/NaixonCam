@@ -21,10 +21,11 @@ L'installateur associe les fichiers `.step`, `.stp`, `.dxf` et `.svg` au program
 
 ## Mettre à jour
 
+NaixonCam vous prévient quand une nouvelle version est disponible. Il interroge GitHub une fois par jour au maximum ; désactivable dans **Paramètres → Mises à jour**. Rien ne s'installe tout seul.
+
 Téléchargez le nouvel installateur et lancez-le par-dessus l'ancienne version. Avant une mise à jour, enregistrez vos projets (icône **Enregistrer**, fichier `.json`).
 
 ## Relier une machine
 
 - **NaixonMotion** : câble réseau ; port 4002 par défaut.
 - **GRBL** : USB ; installez le pilote de la puce USB-série de votre carte si Windows ne la trouve pas.
-- **LinuxCNC** : réseau ; voir le [guide utilisateur](guide.md#linuxcnc).

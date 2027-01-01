@@ -15,6 +15,11 @@ NaixonCam contient les composants ci-dessous. Le texte complet de leurs licences
 | use-sync-external-store | — | [MIT](licenses/use-sync-external-store.txt) | https://github.com/facebook/react |
 | clipper-lib | 6.4.2 | [Boost 1.0](licenses/clipper-lib.txt) | https://sourceforge.net/projects/jsclipper/ |
 | jsbn (in clipper-lib) | — | [BSD-style, © 2005 Tom Wu](http://www-cs-students.stanford.edu/~tjw/jsbn/LICENSE) | http://www-cs-students.stanford.edu/~tjw/jsbn/ |
+| opentype.js | 1.3.4 | [MIT](licenses/opentype.txt) | https://github.com/opentypejs/opentype.js |
+| tiny-inflate (in opentype.js) | 1.0.3 | [MIT](licenses/tiny-inflate.txt) | https://github.com/foliojs/tiny-inflate |
+| string.prototype.codepointat (in opentype.js) | 0.2.1 | [MIT](licenses/string-codepointat.txt) | https://github.com/mathiasbynens/String.prototype.codePointAt |
+| fengari | 0.1.5 | [MIT](licenses/fengari.txt) | https://github.com/fengari-lua/fengari |
+| sprintf-js (in fengari) | 1.1.3 | [BSD 3-Clause](licenses/sprintf-js.txt) | https://github.com/alexei/sprintf.js |
 | Koffi | 3.5.0 | [MIT](licenses/koffi.txt) | https://koffi.dev |
 
 Electron also bundles Chromium and Node.js; their notices are in `LICENSES.chromium.html`, in the installation folder.

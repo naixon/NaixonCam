@@ -21,10 +21,11 @@ The installer associates `.step`, `.stp`, `.dxf` and `.svg` files with the progr
 
 ## Update
 
+NaixonCam tells you when a new version is available. It asks GitHub once a day at most; you can turn it off in **Parameters → Updates**. Nothing installs by itself.
+
 Download the new installer and run it over the old version. Before an update, save your projects (**Save** icon, `.json` file).
 
 ## Connect a machine
 
 - **NaixonMotion**: network cable; default port 4002.
 - **GRBL**: USB; install the driver of the USB-serial chip of your board if Windows does not find it.
-- **LinuxCNC**: network; see the [user guide](guide.md#linuxcnc).

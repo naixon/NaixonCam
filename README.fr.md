@@ -6,16 +6,17 @@
 
 [English](README.md) · [Télécharger](https://github.com/naixon/NaixonCam/releases/latest) · [Installation](docs/fr/installation.md) · [Guide utilisateur](docs/fr/guide.md) · [Versions](CHANGELOG.md)
 
-![Parcours d'outil sur une pièce STEP](docs/fr/images/toolpath.png)
+![Pièce simulée comparée au modèle STEP](docs/fr/images/compare.png)
 
 ## Fonctions
 
 - **Import** de pièces STEP (2.5D : plaques avec poches et perçages) et de dessins DXF.
 - **Esquisse** directement sur le brut : lignes, polylignes, rectangles, cercles, arcs, splines, texte, cotes, accroches aux points du STEP.
-- **Opérations d'usinage** : surfaçage, poche 2D (îlots et côtés ouverts), contour 2D (avec pontets), gravure, perçage, filetage, chanfrein, reprise de coins.
-- **Simulation** avec temps d'usinage estimé.
-- **G-code** pour GRBL, LinuxCNC et Mach3, avec arcs G2/G3.
-- **Pilotage de la machine** : carte NaixonMotion, GRBL (série) et LinuxCNC (réseau), avec jog, palpage, corrections et console lisible. Un simulateur intégré permet d'essayer sans machine.
+- **Opérations d'usinage** : surfaçage, poche 2D (îlots et côtés ouverts), ébauche adaptative, contour 2D (avec pontets), gravure, perçage, alésage à la fraise, rainurage trochoïdal, filetage, chanfrein, reprise de coins.
+- **Simulation** avec temps d'usinage estimé, enlèvement de matière et comparaison au modèle STEP.
+- **G-code** pour NaixonMotion, GRBL et les contrôleurs ISO, avec arcs G2/G3. Les post-processeurs sont des fichiers Lua modifiables.
+- **Recalage à la caméra** : la caméra retrouve des cercles imprimés (fiducials) et recale la découpe sur l'impression.
+- **Pilotage de la machine** : carte NaixonMotion, GRBL et FluidNC (série), avec jog, palpage, corrections et console lisible. Un simulateur intégré permet d'essayer sans machine.
 - **8 langues** : français, anglais, allemand, espagnol, portugais, italien, russe, chinois.
 
 Les fichiers du programme sont dans les [Releases](https://github.com/naixon/NaixonCam/releases). Ce dépôt contient la documentation, pas le code source.
